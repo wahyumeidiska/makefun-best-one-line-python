@@ -11,3 +11,7 @@ Entry for the make.fun bounty "Best One Line of Python": one line of Python that
 ```sh
 python3 main.py
 ```
+
+## How it works
+
+The single line in `main.py` is a list comprehension over 2..100, kept only when no divisor up to its square root divides it, and the resulting list of primes is printed.
